@@ -10621,6 +10621,68 @@ nolink "false"
 \end_layout
 
 \begin_layout Standard
+A sharper test of the agro-dealer sorting channel asks not whether treated farmers change agro-dealers,
+ but whether they reallocate toward better-rated ones,
+ the specific prediction of the sorting mechanism.
+ Restricting attention to farmer-agro-dealer pairs in which the farmer had previously purchased from the agro-dealer,
+ we estimate a linear probability model for whether the farmer buys from that agro-dealer in the most recent season:
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+\mathrm{retained}_{ij}=\alpha+\beta_{1}\,\mathrm{clearing}_{i}+\beta_{2}\,s_{j}+\beta_{3}\,(\mathrm{clearing}_{i}\times s_{j})+\varepsilon_{ij}
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+where 
+\begin_inset Formula $s_{j}$
+\end_inset
+
+ is the agro-dealer’s aggregated peer rating (standardized),
+ the same rating the clearinghouse disseminates,
+ and standard errors are clustered at the catchment level.
+ The sorting channel predicts a positive interaction:
+ treated farmers should differentially retain the agro-dealers that the ratings identify as better.
+ We find no such pattern.
+ The interaction is small,
+ negative,
+ and statistically insignificant (
+\begin_inset Formula $\beta_{3}=-0.038$
+\end_inset
+
+,
+ standard error 0.028;
+ 2,171 pairs from 1,645 farmers).
+ A complementary farmer-level test tells the same story:
+ farmers in the clearinghouse arm buy from agro-dealers rated only 0.05 points higher on the five-point scale than those in the control arm (3.65 versus 3.60),
+ a difference that is not statistically significant.
+\end_layout
+
+\begin_layout Standard
+This null is what our framing anticipates,
+ and the structure of the ratings data explains why.
+ Agro-dealer ratings are highly compressed:
+ on the endline scale the mean rating is 3.6 with a standard deviation of only 0.3,
+ the interquartile range spans 3.44 to 3.84,
+ and 98% of agro-dealers are rated above the midpoint of the scale.
+ There is therefore little agro-dealer-quality variation for farmers to sort on,
+ precisely the condition under which the sorting channel is weak.
+ This compression mechanically limits the power of any sorting test,
+ but it is also substantively informative:
+ when farmers regard essentially all agro-dealers as broadly acceptable,
+ the binding margin is not which agro-dealer to buy from but whether the seed on offer will perform as hoped.
+ The clearinghouse operates on that first-order constraint,
+ farmers’ beliefs about seed performance in general,
+ rather than on the near-degenerate problem of discriminating among agro-dealers.
+\end_layout
+
+\begin_layout Standard
 Overall,
  these results provide weak evidence for agro-dealer sorting as a primary channel.
  The intervention may induce some short-run reallocation across sellers,
