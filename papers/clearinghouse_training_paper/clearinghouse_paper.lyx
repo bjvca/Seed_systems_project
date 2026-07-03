@@ -191,9 +191,7 @@ thanks{Innovation Policy and Scaling Unit,
 \end_inset
 
  From Ratings to Returns:
- Peer Information,
- Farmer Beliefs,
- and Technology Adoption under Performance Uncertainty
+ Can Peer Information Increase Agricultural Technology Adoption?
 \begin_inset Note Note
 status collapsed
 
@@ -239,8 +237,8 @@ Many smallholder farmers in low- and middle-income countries do not adopt modern
  We test this approach in a randomized controlled trial involving 3,500 farmers and 350 agro-dealers in the market for high-yielding maize seed in Uganda.
  We find that the intervention increases farmers’ perceptions of seed performance,
  leads to higher adoption,
- and raises yields by 56 kg/acre,
- equivalent to 13% of the baseline mean.
+ and raises yields by 50 kg/acre,
+ equivalent to 11% of the baseline mean.
  The pattern of results points most strongly to belief updating.
  Switching across agro-dealers increases modestly at midline but is not persistent,
  providing weak evidence for agro-dealer sorting as the primary channel.
@@ -593,8 +591,8 @@ nolink "false"
 
 \begin_layout Standard
 Exposure to aggregated peer ratings increases adoption of high-yielding maize seed and purchases from agro-dealers,
- and treated farmers achieve maize yields that are 56 kg/acre higher than those of the control group at endline,
- equivalent to 13% of the baseline mean.
+ and treated farmers achieve maize yields that are 50 kg/acre higher than those of the control group at endline,
+ equivalent to 11% of the baseline mean.
  The value of maize production net of seed costs is also 66,000 UGX higher for treated farmers.
  Because adoption and productivity effects are consistent with all three channels,
  interpretation rests on outcomes that are predicted to differ across pathways.
@@ -7277,6 +7275,16 @@ Importantly,
 \end_layout
 
 \begin_layout Standard
+In addition to prior uncertainty (the variance of beliefs),
+ we explore whether treatment effects are larger among pessimistic farmers (the level of prior beliefs),
+ proxied by whether farmers believed at baseline that maize seed sold by agro-dealers is adulterated.
+ The subgroup estimates are similar:
+ 0.12 standard deviations among pessimistic farmers,
+ compared with 0.09 in the full sample.
+ - formal interaction test?
+\end_layout
+
+\begin_layout Standard
 \begin_inset Float table
 placement document
 alignment document
@@ -7322,7 +7330,7 @@ begin{center}
 \begin_layout Plain Layout
 
 \backslash
-begin{tabular}{rccccc}
+begin{tabular}{rccccccc}
 \end_layout
 
 \begin_layout Plain Layout
@@ -7346,7 +7354,11 @@ textit{full sample}} &
 \backslash
 multicolumn{2}{c}{
 \backslash
-textit{sub-sample}} 
+textit{non-purchasers}} & 
+\backslash
+multicolumn{2}{c}{
+\backslash
+textit{pessimists}} 
 \backslash
 
 \backslash
@@ -7368,6 +7380,10 @@ textit{endline}} &
 \backslash
 multicolumn{2}{c}{
 \backslash
+textit{endline}} & 
+\backslash
+multicolumn{2}{c}{
+\backslash
 textit{endline}} 
 \backslash
 
@@ -7377,6 +7393,7 @@ textit{endline}}
 
 \begin_layout Plain Layout
 & mean & treated & obs.
+ & treated & obs.
  & treated & obs.
  
 \backslash
@@ -7396,7 +7413,9 @@ cmidrule(lr){2-2}
 \backslash
 cmidrule(lr){3-4} 
 \backslash
-cmidrule(lr){5-6}
+cmidrule(lr){5-6} 
+\backslash
+cmidrule(lr){7-8}
 \end_layout
 
 \begin_layout Plain Layout
@@ -7404,7 +7423,7 @@ cmidrule(lr){5-6}
 \end_layout
 
 \begin_layout Plain Layout
-Index of farmer's seed ratings of agro-dealers$^1$
+Index of farmer's seed ratings$^1$
 \end_layout
 
 \begin_layout Plain Layout
@@ -7432,6 +7451,10 @@ Sexpr{format(round(df_means_end_F_nobase[3,1],digits=0),nsmall=0)}
 \end_layout
 
 \begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
 & 
 \backslash
 Sexpr{format(round(df_ols_end_mech[1,2,2],digits=3),nsmall=3)}$^{
@@ -7443,6 +7466,36 @@ Sexpr{ifelse(df_ols_end_mech[3,2,2]<.01,"**",ifelse(df_ols_end_mech[3,2,2]<.05,"
 & 
 \backslash
 Sexpr{format(round(df_ols_end_mech[4,2,2],digits=0),nsmall=0)}
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+& 
+\backslash
+Sexpr{format(round(df_ols_end_F_het_adult[1,2,2],digits=3),nsmall=3)}$^{
+\backslash
+Sexpr{ifelse(df_ols_end_F_het_adult[3,2,2]<.01,"**",ifelse(df_ols_end_F_het_adult[3,2,2]<.05,"*",ifelse(df_ols_end_F_het_adult[3,2,2]<.1,"+","")))}}$
+\end_layout
+
+\begin_layout Plain Layout
+& 
+\backslash
+Sexpr{format(round(df_ols_end_F_het_adult[4,2,2],digits=0),nsmall=0)}
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+
 \backslash
 
 \backslash
@@ -7465,6 +7518,20 @@ Sexpr{format(round(df_means_end_F_nobase[2,1],digits=3),nsmall=3)})
 Sexpr{format(round(df_ols_end_F_nobase[2,2,1],digits=3),nsmall=3)}) &  & (
 \backslash
 Sexpr{format(round(df_ols_end_mech[2,2,2],digits=3),nsmall=3)}) & 
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+& (
+\backslash
+Sexpr{format(round(df_ols_end_F_het_adult[2,2,2],digits=3),nsmall=3)}) &  &
+\end_layout
+
+\begin_layout Plain Layout
+
 \backslash
 
 \backslash
@@ -7507,7 +7574,8 @@ Note:
   column (2) reports the difference between treatment and control group and the standard error below;
  it is clustered at the level of randomization;
  column (3) reports the number of observations;
- columns (4) and (5) mirror this structure for the sub-sample of farmers who did not use high-yielding maize seed purchased from an agro-dealer on any plot at baseline,
+ columns (4) and (5) mirror this structure for the sub-sample of farmers who did not use high-yielding maize seed purchased from an agro-dealer on any plot at baseline;
+ columns (6) and (7) mirror this structure for the sub-sample of farmers who reported to think that maize seed at agro-dealers is adulterated at baseline,
  **,
  *,
  and + denote significance at the 1
@@ -7527,7 +7595,7 @@ Note:
 \end_layout
 
 \begin_layout Plain Layout
-$^1$The index of farmer's maize seed ratings contains 6 ratings:
+$^1$The index of farmer's maize seed ratings of agro-dealers contains 6 ratings:
  general quality,
  yield,
  drought tolerance,
@@ -9425,8 +9493,8 @@ nolink "false"
 
 \begin_layout Standard
 The overall index shows a positive and statistically significant treatment effect at endline.
- Treated farmers achieve yields that are 56 kilograms per acre higher than those of control farmers,
- a 13% increase relative to the baseline mean and significant at the 1% level.
+ Treated farmers achieve yields that are 50 kilograms per acre higher than those of control farmers,
+ a 11% increase relative to the baseline mean and significant at the 1% level.
  The value of maize production net of seed costs is 66,000 UGX higher for treated farmers,
  approximately 18 USD at the time of the survey.
  Treated farmers also retain less maize for seed at midline,
@@ -9455,9 +9523,9 @@ literal "false"
 \end_inset
 
 ,
- the approximately five percentage point increase in agro-dealer sourcing would account for only a modest share of the observed 56 kg/acre yield gain.
+ the approximately five percentage point increase in agro-dealer sourcing would account for only a modest share of the observed 50 kg/acre yield gain.
 \begin_inset Note Note
-status open
+status collapsed
 
 \begin_layout Plain Layout
 At midline,
@@ -9502,7 +9570,7 @@ literal "false"
 
  also show that correct beliefs about maize varieties can align fertilizer allocation.
  Consistent with this,
- treated farmers are about 5 percentage points more likely to use inorganic fertilizer at both midline and endline.
+ treated farmers are about 5 percentage points more likely to use organic fertilizer at both midline and endline.
 \end_layout
 
 \begin_layout Standard
@@ -9517,8 +9585,8 @@ literal "false"
 
  show that greater certainty about seed quality raises yields and reduces crop failure by inducing farmers to invest more effort.
  We find suggestive evidence consistent with this at midline:
- treated farmers are less likely to intercrop and more likely to plant the recommended number of seeds per hill,
- both indicative of increased production effort.
+ treated farmers are more likely to plant the recommended number of seeds per hill,
+ indicative of increased production effort.
 \end_layout
 
 \begin_layout Standard

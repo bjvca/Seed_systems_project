@@ -6032,6 +6032,8 @@ baseline_farmers$index_practices_base <- index_practices_base$index
 baseline_farmers$mid_Check2.check.maize.q25h <- baseline_farmers$CHECK.MAIZE.Q25H
 baseline_farmers$mid_Check2.check.maize.q25h<-ifelse(baseline_farmers$mid_Check2.check.maize.q25h=="Yes",1,0)
 
+baseline_farmers$Check2.check.maize.q25h_save <- baseline_farmers$Check2.check.maize.q25h
+
 #farmer saved
 baseline_farmers$mid_Check2.check.maize.q31 <- baseline_farmers$CHECK.MAIZE.Q31
 baseline_farmers$mid_Land_Races<-ifelse(baseline_farmers$mid_Check2.check.maize.q31=="Land_Races",1,0)
@@ -8006,6 +8008,19 @@ df_ols_end_mech[1,2,2] <- coef_test(ols, vcov_cluster)$beta[3]
 df_ols_end_mech[2,2,2] <- coef_test(ols, vcov_cluster)$SE[3]
 df_ols_end_mech[3,2,2] <- coef_test(ols, vcov_cluster)$p_Satt[3]
 df_ols_end_mech[4,2,2] <- nobs(ols)
+
+df_ols_end_F_het_adult <- array(NA,dim=c(4,3,17))
+
+i <- 1
+ols <- lm(as.formula(paste(results_farmer_nobase[i],"training_demeaned*clearing*farmer_demeaned",sep="~")),data=baseline_farmers[baseline_farmers$Check2.check.maize.q25h_save==1,])
+vcov_cluster <- vcovCR(ols,cluster=baseline_farmers[baseline_farmers$Check2.check.maize.q25h_save==1,]$catchID,type="CR0")
+
+df_ols_end_F_het_adult[1,2,2] <- coef_test(ols, vcov_cluster)$beta[3]
+df_ols_end_F_het_adult[2,2,2] <- coef_test(ols, vcov_cluster)$SE[3]
+df_ols_end_F_het_adult[3,2,2] <- coef_test(ols, vcov_cluster)$p_Satt[3]
+df_ols_end_F_het_adult[4,2,2] <- nobs(ols)
+
+
 
 i <- 17
 ols <- lm(as.formula(paste(results_farmer_nobase[i],"training_demeaned*clearing*farmer_demeaned",sep="~")),data=baseline_farmers[baseline_farmers$agro_save==0,])
