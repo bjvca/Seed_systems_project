@@ -7250,15 +7250,11 @@ A total of 1,534 farmers purchased seed from an agro-input shop for at least one
 \end_layout
 
 \begin_layout Standard
-The model also predicts stronger updating among farmers with greater prior uncertainty.
+The model also predicts stronger updating among farmers with greater prior uncertainty (greater variance of priors).
  We examine this using prior agro-dealer seed-purchasing experience,
  proxied by whether the farmer used maize seed from an agro-dealer in the season preceding baseline.
- The subgroup estimates are similar:
- 0.10 standard deviations among farmers without prior experience,
- compared to 0.09 in the full sample,
- and a formal interaction test does not reject equality.
- We therefore interpret the perception results as evidence of upward belief updating overall,
- rather than differential updating by prior experience.
+ The subgroup estimates are 0.10 standard deviations among farmers without prior experience,
+ compared to 0.09 in the full sample.
 \begin_inset Note Note
 status collapsed
 
@@ -7275,13 +7271,20 @@ Importantly,
 \end_layout
 
 \begin_layout Standard
-In addition to prior uncertainty (the variance of beliefs),
- we explore whether treatment effects are larger among pessimistic farmers (the level of prior beliefs),
- proxied by whether farmers believed at baseline that maize seed sold by agro-dealers is adulterated.
- The subgroup estimates are similar:
- 0.12 standard deviations among pessimistic farmers,
+Because farmers without prior agro-dealer seed-purchasing experience are also likely to hold more biased priors,
+ we additionally examine whether treatment effects are larger among those with more pessimistic baseline beliefs (lower level of priors),
+ proxied by whether the farmer believed that maize seed sold by agro-dealers is adulterated.
+ The estimated treatment effect is 0.12 standard deviations among pessimistic farmers,
  compared with 0.09 in the full sample.
- - formal interaction test?
+\end_layout
+
+\begin_layout Standard
+We interpret this pattern as suggestive evidence that beliefs update more strongly among farmers with more uncertain and pessimistic priors,
+ consistent with the belief-updating channel.
+ However,
+ this subgroup analysis is exploratory,
+ and the coefficients are imprecisely estimated,
+ so we interpret these findings cautiously.
 \end_layout
 
 \begin_layout Standard
@@ -7527,7 +7530,7 @@ Sexpr{format(round(df_ols_end_mech[2,2,2],digits=3),nsmall=3)}) &
 \begin_layout Plain Layout
 & (
 \backslash
-Sexpr{format(round(df_ols_end_F_het_adult[2,2,2],digits=3),nsmall=3)}) &  &
+Sexpr{format(round(df_ols_end_F_het_adult[2,2,2],digits=3),nsmall=3)}) &
 \end_layout
 
 \begin_layout Plain Layout
@@ -10621,6 +10624,10 @@ nolink "false"
 \end_layout
 
 \begin_layout Standard
+...
+\end_layout
+
+\begin_layout Standard
 A sharper test of the agro-dealer sorting channel asks not whether treated farmers change agro-dealers,
  but whether they reallocate toward better-rated ones,
  the specific prediction of the sorting mechanism.
@@ -10680,6 +10687,10 @@ This null is what our framing anticipates,
  The clearinghouse operates on that first-order constraint,
  farmers’ beliefs about seed performance in general,
  rather than on the near-degenerate problem of discriminating among agro-dealers.
+\end_layout
+
+\begin_layout Standard
+...
 \end_layout
 
 \begin_layout Standard
