@@ -873,6 +873,13 @@ This section develops a model of how aggregated peer information affects farmer 
 
 \begin_layout Subsection
 Setup
+\begin_inset CommandInset label
+LatexCommand label
+name "subsec:setup"
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
@@ -7010,6 +7017,13 @@ Note:
 
 \begin_layout Subsection
 Rating data
+\begin_inset CommandInset label
+LatexCommand label
+name "subsec:rating data"
+
+\end_inset
+
+
 \end_layout
 
 \begin_layout Standard
@@ -10621,24 +10635,28 @@ nolink "false"
  The intervention increases switching by 6.2 percentage points at midline,
  significant at the 10% level,
  but the estimate is smaller and no longer statistically significant at endline.
+ It may induce some short-run reallocation across sellers,
+ but the effect does not persist.
 \end_layout
 
 \begin_layout Standard
-...
-\end_layout
+An exploratory test of the agro-dealer sorting channel examines whether treated farmers reallocate purchases toward better-rated agro-dealers.
+ Restricting the sample to farmer-agro-dealer pairs in which the farmer had previously purchased from the agro-dealer,
+ we estimate the following linear probability model for whether farmer 
+\begin_inset Formula $f$
+\end_inset
 
-\begin_layout Standard
-A sharper test of the agro-dealer sorting channel asks not whether treated farmers change agro-dealers,
- but whether they reallocate toward better-rated ones,
- the specific prediction of the sorting mechanism.
- Restricting attention to farmer-agro-dealer pairs in which the farmer had previously purchased from the agro-dealer,
- we estimate a linear probability model for whether the farmer buys from that agro-dealer in the most recent season:
+ repurchases from agro-dealer 
+\begin_inset Formula $d$
+\end_inset
+
+ :
 \end_layout
 
 \begin_layout Standard
 \begin_inset Formula 
 \[
-\mathrm{retained}_{ij}=\alpha+\beta_{1}\,\mathrm{clearing}_{i}+\beta_{2}\,s_{j}+\beta_{3}\,(\mathrm{clearing}_{i}\times s_{j})+\varepsilon_{ij}
+\mathrm{repurchase}_{fd}=\alpha+\beta_{1}\,T_{j}+\beta_{2}\,s_{d}+\beta_{3}\,(T_{j}\times s_{d})+\varepsilon_{fd}
 \]
 
 \end_inset
@@ -10648,59 +10666,129 @@ A sharper test of the agro-dealer sorting channel asks not whether treated farme
 
 \begin_layout Standard
 where 
-\begin_inset Formula $s_{j}$
+\begin_inset Formula $T_{j}$
 \end_inset
 
- is the agro-dealer’s aggregated peer rating (standardized),
- the same rating the clearinghouse disseminates,
- and standard errors are clustered at the catchment level.
- The sorting channel predicts a positive interaction:
- treated farmers should differentially retain the agro-dealers that the ratings identify as better.
- We find no such pattern.
- The interaction is small,
+ is a binary indicator for treatment assignment,
+ 
+\begin_inset Formula $s_{d}$
+\end_inset
+
+ is the agro-dealer’s aggregated peer rating – the information disseminated by the intervention,
+ and standard errors are clustered at the level of catchment area 
+\begin_inset Formula $j$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+The sorting channel predicts a positive interaction:
+ treated farmers should be more likely to repurchase from agro-dealers with higher ratings.
+ We find no evidence of such a pattern.
+ The interaction coefficient is small,
  negative,
  and statistically insignificant (
-\begin_inset Formula $\beta_{3}=-0.038$
+\begin_inset Formula $\beta_{3}$
 \end_inset
 
-,
+ = -0.038,
  standard error 0.028;
- 2,171 pairs from 1,645 farmers).
- A complementary farmer-level test tells the same story:
- farmers in the clearinghouse arm buy from agro-dealers rated only 0.05 points higher on the five-point scale than those in the control arm (3.65 versus 3.60),
- a difference that is not statistically significant.
+ 2,171 farmer-agro-dealer pairs from 1,645 farmers).
 \end_layout
 
 \begin_layout Standard
-This null is what our framing anticipates,
- and the structure of the ratings data explains why.
- Agro-dealer ratings are highly compressed:
- on the endline scale the mean rating is 3.6 with a standard deviation of only 0.3,
+A complementary farmer-level analysis reaches the same conclusion.
+ Treated farmers purchase from agro-dealers with ratings only 0.05 points higher than those chosen by control farmers (3.65 vs.
+ 3.60),
+ a difference that is not statistically significant.
+ Thus,
+ treated farmers are not more likely to repurchase from higher-rated agro-dealers.
+\end_layout
+
+\begin_layout Standard
+Taken together,
+ these findings provide no support for agro-dealer sorting as the primary mechanism.
+ The distribution of agro-dealer ratings helps explain why.
+ Ratings show little variation:
+ at endline,
+ the mean is 3.6 with a standard deviation of 0.3,
  the interquartile range spans 3.44 to 3.84,
  and 98% of agro-dealers are rated above the midpoint of the scale.
- There is therefore little agro-dealer-quality variation for farmers to sort on,
- precisely the condition under which the sorting channel is weak.
- This compression mechanically limits the power of any sorting test,
+ This matches the condition under which the model says the sorting channel should be weak:
+ when ratings are similar across agro-dealers,
+ they contain little agro-dealer-specific information (Section 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "subsec:Dealer-sorting"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
+\end_inset
+
+),
+ and our assumption that intrinsic seed performance is common across agro-dealers,
+ so that any cross-dealer variation arises from differences in handling and storage effort (Section 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "subsec:setup"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
+\end_inset
+
+).
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+For evidence on the informativeness of the rating data,
+ see Subsection 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "subsec:rating data"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
+\end_inset
+
+ and Appendix 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "A.4 Agro-dealer rating patterns"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
+\end_inset
+
+.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+This compression limits the power of any sorting test,
  but it is also substantively informative:
- when farmers regard essentially all agro-dealers as broadly acceptable,
- the binding margin is not which agro-dealer to buy from but whether the seed on offer will perform as hoped.
- The clearinghouse operates on that first-order constraint,
- farmers’ beliefs about seed performance in general,
- rather than on the near-degenerate problem of discriminating among agro-dealers.
-\end_layout
-
-\begin_layout Standard
-...
-\end_layout
-
-\begin_layout Standard
-Overall,
- these results provide weak evidence for agro-dealer sorting as a primary channel.
- The intervention may induce some short-run reallocation across sellers,
- but the effect does not persist.
- This suggests that the intervention primarily affects whether farmers engage with agro-dealers at all,
- rather than which agro-dealer they choose.
- This is consistent with 
+ when the farmers who rate regard essentially all agro-dealers as acceptable,
+ the binding constraint is not which agro-dealer to choose,
+ but whether purchasing seed from an agro-dealer is worthwhile at all – consistent with the treatment operating through farmers’ beliefs about agro-dealer seed performance in general,
+ rather than through sorting across agro-dealers.
+ This is in line with 
 \begin_inset CommandInset citation
 LatexCommand citet
 key "hasanain2019no"
