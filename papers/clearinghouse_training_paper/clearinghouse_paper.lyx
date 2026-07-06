@@ -538,7 +538,7 @@ literal "false"
 \end_layout
 
 \begin_layout Standard
-We test this approach in a randomized controlled trial (RCT) involving approximately 3,500 smallholder farmers and 350 agro-dealers in the market for high-yielding maize seed in Uganda,
+We test this approach in a randomized controlled trial (RCT) involving 3,470 smallholder farmers and 348 agro-dealers in the market for high-yielding maize seed in Uganda,
  where several studies document substantial performance uncertainty 
 \begin_inset CommandInset citation
 LatexCommand citep
@@ -6281,11 +6281,12 @@ name "subsec:Survey-attrition"
 Table 
 \begin_inset CommandInset ref
 LatexCommand ref
-reference "tab:Survey-attrition"
+reference "tab:Survey-attrition-1"
 plural "false"
 caps "false"
 noprefix "false"
 nolink "false"
+tuple "list"
 
 \end_inset
 
@@ -6347,309 +6348,6 @@ nolink "false"
 \end_layout
 
 \begin_layout Standard
-\begin_inset Float table
-placement document
-alignment document
-wide false
-sideways false
-status collapsed
-
-\begin_layout Plain Layout
-\begin_inset Caption Standard
-
-\begin_layout Plain Layout
-Attrition
-\begin_inset CommandInset label
-LatexCommand label
-name "tab:Survey-attrition"
-
-\end_inset
-
-
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Plain Layout
-\begin_inset ERT
-status open
-
-\begin_layout Plain Layout
-
-\backslash
-small
-\end_layout
-
-\begin_layout Plain Layout
-
-\backslash
-begin{center}
-\end_layout
-
-\begin_layout Plain Layout
-
-\backslash
-begin{tabular}{rcccc}
-\end_layout
-
-\begin_layout Plain Layout
-
-\backslash
-hline
-\backslash
-hline
-\end_layout
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\begin_layout Plain Layout
-& 
-\backslash
-multicolumn{2}{c}{
-\backslash
-textit{midline}} & 
-\backslash
-multicolumn{2}{c}{
-\backslash
-textit{endline}} 
-\backslash
-
-\backslash
-
-\end_layout
-
-\begin_layout Plain Layout
-& mean  & treated & mean & treated
-\backslash
-
-\backslash
-
-\end_layout
-
-\begin_layout Plain Layout
-
-\backslash
-cmidrule(lr){2-3} 
-\backslash
-cmidrule(lr){4-5}
-\end_layout
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\begin_layout Plain Layout
-Agro-dealer left the sample
-\end_layout
-
-\begin_layout Plain Layout
-& 
-\backslash
-Sexpr{format(round(df_averages_attritionD[1,1],digits=3),nsmall=3)}
-\end_layout
-
-\begin_layout Plain Layout
-& 
-\backslash
-Sexpr{format(round(df_ols_attritionD[1,2,1],digits=3),nsmall=3)}$^{
-\backslash
-Sexpr{ifelse(df_ols_attritionD[3,2,1]<.01,"**",ifelse(df_ols_attritionD[3,2,1]<.05,"*",ifelse(df_ols_attritionD[3,2,1]<.1,"+","")))}}$
-\end_layout
-
-\begin_layout Plain Layout
-& 
-\backslash
-Sexpr{format(round(df_averages_attritionD_end[1,1],digits=3),nsmall=3)}
-\end_layout
-
-\begin_layout Plain Layout
-& 
-\backslash
-Sexpr{format(round(df_ols_end_attritionD_end[1,2,1],digits=3),nsmall=3)}$^{
-\backslash
-Sexpr{ifelse(df_ols_end_attritionD_end[3,2,1]<.01,"**",ifelse(df_ols_end_attritionD_end[3,2,1]<.05,"*",ifelse(df_ols_end_attritionD_end[3,2,1]<.1,"+","")))}}$
-\backslash
-
-\backslash
-
-\end_layout
-
-\begin_layout Plain Layout
-& (
-\backslash
-Sexpr{format(round(df_averages_attritionD[2,1],digits=3),nsmall=3)})
-\end_layout
-
-\begin_layout Plain Layout
-& (
-\backslash
-Sexpr{format(round(df_ols_attritionD[2,2,1],digits=3),nsmall=3)})
-\end_layout
-
-\begin_layout Plain Layout
-& (
-\backslash
-Sexpr{format(round(df_averages_attritionD_end[2,1],digits=3),nsmall=3)})
-\end_layout
-
-\begin_layout Plain Layout
-& (
-\backslash
-Sexpr{format(round(df_ols_end_attritionD_end[2,2,1],digits=3),nsmall=3)})
-\end_layout
-
-\begin_layout Plain Layout
-
-\backslash
-
-\backslash
-
-\end_layout
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\begin_layout Plain Layout
-Farmer left the sample
-\end_layout
-
-\begin_layout Plain Layout
-& 
-\backslash
-Sexpr{format(round(df_averages_attritionF[1,1],digits=3),nsmall=3)}
-\end_layout
-
-\begin_layout Plain Layout
-& 
-\backslash
-Sexpr{format(round(df_ols_attritionF[1,2,1],digits=3),nsmall=3)}$^{
-\backslash
-Sexpr{ifelse(df_ols_attritionF[3,2,1]<.01,"**",ifelse(df_ols_attritionF[3,2,1]<.05,"*",ifelse(df_ols_attritionF[3,2,1]<.1,"+","")))}}$
-\end_layout
-
-\begin_layout Plain Layout
-& 
-\backslash
-Sexpr{format(round(df_averages_attritionF_end[1,1],digits=3),nsmall=3)}
-\end_layout
-
-\begin_layout Plain Layout
-& 
-\backslash
-Sexpr{format(round(df_ols_end_attritionF_end[1,2,1],digits=3),nsmall=3)}$^{
-\backslash
-Sexpr{ifelse(df_ols_end_attritionF_end[3,2,1]<.01,"**",ifelse(df_ols_end_attritionF_end[3,2,1]<.05,"*",ifelse(df_ols_end_attritionF_end[3,2,1]<.1,"+","")))}}$
-\backslash
-
-\backslash
-
-\end_layout
-
-\begin_layout Plain Layout
-& (
-\backslash
-Sexpr{format(round(df_averages_attritionF[2,1],digits=3),nsmall=3)})
-\end_layout
-
-\begin_layout Plain Layout
-& (
-\backslash
-Sexpr{format(round(df_ols_attritionF[2,2,1],digits=3),nsmall=3)})
-\end_layout
-
-\begin_layout Plain Layout
-& (
-\backslash
-Sexpr{format(round(df_averages_attritionF_end[2,1],digits=3),nsmall=3)})
-\end_layout
-
-\begin_layout Plain Layout
-& (
-\backslash
-Sexpr{format(round(df_ols_end_attritionF_end[2,2,1],digits=3),nsmall=3)})
-\backslash
-
-\backslash
-
-\end_layout
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\begin_layout Plain Layout
-
-\backslash
-hline
-\backslash
-hline
-\end_layout
-
-\begin_layout Plain Layout
-
-\backslash
-end{tabular}
-\end_layout
-
-\begin_layout Plain Layout
-
-\backslash
-end{center}
-\end_layout
-
-\begin_layout Plain Layout
-
-\backslash
-footnotesize
-\end_layout
-
-\begin_layout Plain Layout
-Note:
- Columns (1) and (3) report sample means at mid- and endline and standard deviations below;
-  columns (2) and (4) report differences between treatment and control groups and standard errors below;
- they are clustered at the level of randomization;
- **,
- *,
- and + denote significance at the 1
-\backslash
-%,
- 5
-\backslash
-%,
- and 10
-\backslash
-% levels.
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-\begin_inset Note Note
-status open
-
-\begin_layout Plain Layout
-with nobs,
- but that makes 348 agro-dealers vs.
- 3470 farmers very salient:
- 
 \begin_inset Float table
 placement document
 alignment document
@@ -6998,11 +6696,6 @@ Note:
  and 10
 \backslash
 % levels.
-\end_layout
-
-\end_inset
-
-
 \end_layout
 
 \end_inset
